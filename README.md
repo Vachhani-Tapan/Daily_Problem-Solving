@@ -334,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0098-validate-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0199-binary-tree-right-side-view) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0513-find-bottom-left-tree-value](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0513-find-bottom-left-tree-value) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0098-validate-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0199-binary-tree-right-side-view) |
+| [0513-find-bottom-left-tree-value](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0513-find-bottom-left-tree-value) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0098-validate-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0199-binary-tree-right-side-view) |
+| [0513-find-bottom-left-tree-value](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0513-find-bottom-left-tree-value) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0700-search-in-a-binary-search-tree) |
 ## String Matching
 |  |
@@ -390,4 +393,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0199-binary-tree-right-side-view) |
+| [0513-find-bottom-left-tree-value](https://github.com/Vachhani-Tapan/Daily_Problem-Solving/tree/master/0513-find-bottom-left-tree-value) |
 <!---LeetCode Topics End-->
