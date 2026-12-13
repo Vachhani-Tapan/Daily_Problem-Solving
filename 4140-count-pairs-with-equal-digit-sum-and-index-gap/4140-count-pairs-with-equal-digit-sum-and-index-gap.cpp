@@ -15,9 +15,9 @@ public:
             digitSum.push_back(sum);
         }
 
-        long int ans = 0;
+        long long ans = 0;
 
-        unordered_map<long long , long long> mpp;
+        unordered_map<int , long long> mpp;
 
         for (int j = d; j < nums.size(); j++) {
             mpp[digitSum[j-d]]++;
