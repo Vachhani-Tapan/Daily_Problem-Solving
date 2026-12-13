@@ -15,7 +15,7 @@ public:
             digitSum.push_back(sum);
         }
 
-        long long ans = 0;
+        long int ans = 0;
 
         unordered_map<long long , long long> mpp;
 
